@@ -34,7 +34,9 @@ jobs:
       - name: Verify streak calculations
         run: python3 -m unittest discover -s tests -v
       - name: Generate dated statistics
-        run: python3 scripts/update_stats.py --output /tmp/profile-statistics
+        env:
+          PROFILE_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/update_stats.py --username "$PROFILE_USERNAME" --output /tmp/profile-statistics
       - name: Publish statistics without changing profile contributions
         run: |
           git fetch --prune origin
@@ -56,7 +58,7 @@ jobs:
             exit 0
           fi
           git diff --cached --name-only
-          git -c user.name=RobaireTH -c user.email=robaireth@gmail.com commit -m "chore(stats): refresh contribution dates and streaks"
+          git -c user.name=RobaireTH -c user.email=153534007+RobaireTH@users.noreply.github.com commit -m "chore(stats): refresh contribution dates and streaks"
           git fetch --prune origin
           git status -sb
           git push origin HEAD:chore/profile-stats

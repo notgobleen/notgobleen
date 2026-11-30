@@ -59,7 +59,6 @@ def summarize(days, today, created):
         day -= timedelta(days=1)
     start = max(rolling_start(today), created)
     return {
-        "username": "robaireth",
         "window": {"start": start.isoformat(), "end": today.isoformat(),
                    "contributions": sum(days[d] for d in dates_between(start, today))},
         "current": {"days": current,
@@ -185,7 +184,7 @@ def write_assets(stats, output):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--username", default="robaireth")
+    parser.add_argument("--username", required=True)
     parser.add_argument("--output", type=Path, default=Path("assets"))
     args = parser.parse_args()
     stats = fetch_stats(args.username, datetime.now(timezone.utc).replace(microsecond=0))
