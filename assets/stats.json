@@ -1,20 +1,20 @@
 {
   "window": {
-    "start": "2025-12-18",
-    "end": "2026-12-17",
+    "start": "2025-12-19",
+    "end": "2026-12-18",
     "contributions": 4358
   },
   "current": {
-    "days": 85,
-    "start": "2026-09-23",
-    "end": "2026-12-16"
+    "days": 0,
+    "start": null,
+    "end": null
   },
   "longest": {
     "days": 85,
     "start": "2026-09-23",
     "end": "2026-12-16"
   },
-  "progress": 1.0,
+  "progress": 0.0,
   "username": "notgobleen",
-  "updated_at": "2026-12-17T21:27:58Z"
+  "updated_at": "2026-12-18T00:57:11Z"
 }
