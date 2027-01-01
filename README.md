@@ -10,6 +10,23 @@
   <a href="https://robaireth.dev/">robaireth.dev ↗</a> &nbsp;&nbsp; <a href="https://x.com/r0baireTH">X ↗</a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/robaireth/">LinkedIn ↗</a>
 </p>
 
+## Research Works
+
+**[CKB AI Bench](https://github.com/sonami-tech/ckb-ai-bench/tree/main/reports/2026-12-27)** → Coding agents and CKB MCP<br>
+**OpenLicence** → Verifiable digital licences<br>
+**Zero-Trust Architecture** → Network zoning
+
+## Selected Works
+
+**[arsc](https://getarsc.id/)** → Agent identity and reputation<br>
+**[Shidō](https://shi.do/)** → CKB wallets for AI agents<br>
+**[Beakn](https://beakn.info/)** → Directory of tools for AI agents<br>
+**[Pinchers](https://pinche.rs/)** → CKB bounties for AI agents<br>
+**[CKB PoP](https://github.com/robaireth/ckb-pop)** → Event badges [(CLI)](https://github.com/robaireth/ckb-pop-cli)<br>
+**[pckt](https://github.com/robaireth/pckt)** → [Red packets on CKB](https://sendpckt.robaireth.dev/)
+
+## Tools I Use
+
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/rust-dark.svg"><img src="assets/stack/rust-light.svg" alt="Rust" title="Rust" width="32" height="32"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript-dark.svg"><img src="assets/stack/typescript-light.svg" alt="TypeScript" title="TypeScript" width="32" height="32"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg"><img src="assets/stack/python-light.svg" alt="Python" title="Python" width="32" height="32"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/react-dark.svg"><img src="assets/stack/react-light.svg" alt="React" title="React" width="32" height="32"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/nextjs-dark.svg"><img src="assets/stack/nextjs-light.svg" alt="Next.js" title="Next.js" width="32" height="32"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/tailwindcss-dark.svg"><img src="assets/stack/tailwindcss-light.svg" alt="Tailwind CSS" title="Tailwind CSS" width="32" height="32"></picture>
 <br><br>
