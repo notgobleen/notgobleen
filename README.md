@@ -3,9 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://robaireth.dev"><strong>Website</strong></a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://x.com/0xrobaireth"><strong>X</strong></a> &nbsp;&nbsp;·&nbsp;&nbsp; <a href="https://www.linkedin.com/in/robaireth"><strong>LinkedIn</strong></a>
+  <strong>Mayowa Temitope AKINYELE</strong>
 </p>
-<br>
+
+<p align="center">
+  <a href="https://robaireth.dev/">robaireth.dev ↗</a> &nbsp;&nbsp; <a href="https://x.com/r0baireTH">X ↗</a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/robaireth/">LinkedIn ↗</a>
+</p>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/rust-dark.svg"><img src="assets/stack/rust-light.svg" alt="Rust" title="Rust" width="32" height="32"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript-dark.svg"><img src="assets/stack/typescript-light.svg" alt="TypeScript" title="TypeScript" width="32" height="32"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/python-dark.svg"><img src="assets/stack/python-light.svg" alt="Python" title="Python" width="32" height="32"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/react-dark.svg"><img src="assets/stack/react-light.svg" alt="React" title="React" width="32" height="32"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/nextjs-dark.svg"><img src="assets/stack/nextjs-light.svg" alt="Next.js" title="Next.js" width="32" height="32"></picture> &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/tailwindcss-dark.svg"><img src="assets/stack/tailwindcss-light.svg" alt="Tailwind CSS" title="Tailwind CSS" width="32" height="32"></picture>
@@ -92,7 +95,7 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/notgobleen/notgobleen/chore/profile-stats/assets/streak-dark.svg">
-  <img src="https://raw.githubusercontent.com/notgobleen/notgobleen/chore/profile-stats/assets/streak-light.svg" alt="Dated GitHub contributions and streaks, refreshed hourly. The ring shows the current streak as a percentage of the all-time longest streak." width="720">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/robaireth/robaireth/chore/profile-stats/assets/streak-dark.svg">
+  <img src="https://raw.githubusercontent.com/robaireth/robaireth/chore/profile-stats/assets/streak-light.svg" alt="Dated GitHub contributions and streaks, refreshed hourly. The ring shows the current streak as a percentage of the all-time longest streak." width="720">
 </picture>
 </p>
